@@ -1,0 +1,21 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment & local state
+.env
+.env.local
+.mini-agent/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
